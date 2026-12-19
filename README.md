@@ -1,31 +1,31 @@
 <div align="center">
 
   <!-- Cinematic Header Banner -->
-  <img src="https://raw.githubusercontent.com/yuvrajlaptop2008-byte/yuvrajlaptop2008-byte/main/assets/banner.png" width="100%" alt="Yuvraj Thakur - Header Banner" style="border-radius: 12px;" />
+  <img src="https://raw.githubusercontent.com/yuvrajlaptop2008-byte/yuvrajlaptop2008-byte/main/assets/banner.png" width="100%" alt="Yuvraj Thakur - Header Banner" />
 
   <br/><br/>
 
   <!-- Developer Identity & Typing Headline -->
   <img src="https://raw.githubusercontent.com/yuvrajlaptop2008-byte/yuvrajlaptop2008-byte/main/assets/code_icon.png" width="44" height="44" alt="Code Icon" />
   <h1>⚔️ Yuvraj Thakur</h1>
-  
+
   <p>
     <b>AI Developer Tooling &bull; Autonomous Agent Systems &bull; Full-Stack Engineering</b>
   </p>
 
   <a href="https://github.com/yuvrajlaptop2008-byte">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+Hi%2C+I'm+Yuvraj+Thakur+(%40yuvrajlaptop2008-byte)+%F0%9F%91%8B;Building+Autonomous+AI+Dev+Agents+%26+Intelligent+Pipelines;Full-Stack+Architect+%E2%80%A2+Next.js%2C+TypeScript%2C+Python%2C+Cloud;Creator+of+ReadmeForge;The+best+code+is+the+code+never+written." alt="Typing SVG Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+Hi%2C+I%27m+Yuvraj+Thakur+(%40yuvrajlaptop2008-byte)+%F0%9F%91%8B;Building+Autonomous+AI+Dev+Agents+%26+Intelligent+Pipelines;Full-Stack+Architect+%E2%80%A2+Next.js%2C+TypeScript%2C+Python%2C+Cloud;Creator+of+ReadmeForge;The+best+code+is+the+code+never+written." alt="Typing SVG Headline" />
   </a>
 
   <br/><br/>
-  
+
   <!-- Status & Quick Navigation Badges -->
   <p>
     <a href="https://github.com/yuvrajlaptop2008-byte?tab=repositories">
       <img src="https://img.shields.io/badge/GitHub-Repositories-22D3EE?style=for-the-badge&logo=github&logoColor=090d16" alt="Browse Repositories" />
     </a>
     <a href="https://github.com/yuvrajlaptop2008-byte/readmeforge">
-      <img src="https://img.shields.io/badge/Flagship-ReadmeForge-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Featured Project ReadmeForge" />
+      <img src="https://img.shields.io/badge/Flagship-ReadmeForge-8B5CF6?style=for-the-badge&logo=markdown&logoColor=white" alt="Featured Project ReadmeForge" />
     </a>
     <a href="mailto:yuvrajlaptop2008@gmail.com">
       <img src="https://img.shields.io/badge/Email-Get%20In%20Touch-00F0FF?style=for-the-badge&logo=gmail&logoColor=090d16" alt="Contact Yuvraj via Email" />
@@ -43,14 +43,14 @@
   <tr>
     <td width="34%" valign="top" align="center">
       <br/>
-      <img src="https://raw.githubusercontent.com/yuvrajlaptop2008-byte/yuvrajlaptop2008-byte/main/assets/ninja_cat.png" width="160" height="160" style="border-radius: 50%; border: 2px solid #22D3EE;" alt="Yuvraj Thakur Avatar" />
+      <img src="https://raw.githubusercontent.com/yuvrajlaptop2008-byte/yuvrajlaptop2008-byte/main/assets/ninja_cat.png" width="160" height="160" alt="Yuvraj Thakur Avatar" />
       <br/><br/>
       <b>Yuvraj Thakur</b><br/>
       <code>@yuvrajlaptop2008-byte</code>
       <br/><br/>
       <p align="left">
         📍 <b>Location:</b> India 🇮🇳<br/>
-        ⚡ <b>Focus:</b> AI Agents & Modern Web<br/>
+        ⚡ <b>Focus:</b> AI Agents &amp; Modern Web<br/>
         💼 <b>Status:</b> Shipping Open Source<br/>
         📫 <b>Contact:</b> <a href="mailto:yuvrajlaptop2008@gmail.com">yuvrajlaptop2008@gmail.com</a>
       </p>
@@ -128,10 +128,10 @@ Visitors can review the concrete engineering decisions, system architectures, an
       </td>
       <td valign="top">
         🟢 <b>Active Development</b><br/>
-        • Full Vitest test suite<br/>
-        • 100% passing unit &amp; integration tests<br/>
-        • Turbopack local runtime<br/>
-        • <a href="https://github.com/yuvrajlaptop2008-byte/readmeforge">View Repository &rarr;</a>
+        &bull; Full Vitest test suite<br/>
+        &bull; 100% passing unit &amp; integration tests<br/>
+        &bull; Turbopack local runtime<br/>
+        &bull; <a href="https://github.com/yuvrajlaptop2008-byte/readmeforge">View Repository &rarr;</a>
       </td>
     </tr>
     <tr>
@@ -149,10 +149,10 @@ Visitors can review the concrete engineering decisions, system architectures, an
       </td>
       <td valign="top">
         🟡 <b>Active Development</b><br/>
-        • Automated loop execution<br/>
-        • Worktree sandboxing<br/>
-        • Test-driven self-check<br/>
-        • <a href="https://github.com/yuvrajlaptop2008-byte/ai-dev-agent">View Repository &rarr;</a>
+        &bull; Automated loop execution<br/>
+        &bull; Worktree sandboxing<br/>
+        &bull; Test-driven self-check<br/>
+        &bull; <a href="https://github.com/yuvrajlaptop2008-byte/ai-dev-agent">View Repository &rarr;</a>
       </td>
     </tr>
     <tr>
@@ -170,10 +170,10 @@ Visitors can review the concrete engineering decisions, system architectures, an
       </td>
       <td valign="top">
         🟡 <b>Active Development</b><br/>
-        • Gateway communication protocol<br/>
-        • Background process manager<br/>
-        • Local utility routing<br/>
-        • <a href="https://github.com/yuvrajlaptop2008-byte/nova">View Repository &rarr;</a>
+        &bull; Gateway communication protocol<br/>
+        &bull; Background process manager<br/>
+        &bull; Local utility routing<br/>
+        &bull; <a href="https://github.com/yuvrajlaptop2008-byte/nova">View Repository &rarr;</a>
       </td>
     </tr>
     <tr>
@@ -191,9 +191,9 @@ Visitors can review the concrete engineering decisions, system architectures, an
       </td>
       <td valign="top">
         🔵 <b>Prototype / Beta</b><br/>
-        • Question engine implementation<br/>
-        • Assessment delivery interface<br/>
-        • <a href="https://github.com/yuvrajlaptop2008-byte/EduAI-V5">View Repository &rarr;</a>
+        &bull; Question engine implementation<br/>
+        &bull; Assessment delivery interface<br/>
+        &bull; <a href="https://github.com/yuvrajlaptop2008-byte/EduAI-V5">View Repository &rarr;</a>
       </td>
     </tr>
   </tbody>
@@ -202,34 +202,21 @@ Visitors can review the concrete engineering decisions, system architectures, an
 <br/>
 
 <!-- Featured Repository Cards -->
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <a href="https://github.com/yuvrajlaptop2008-byte/readmeforge">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=readmeforge&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="ReadmeForge GitHub Repository Card" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/yuvrajlaptop2008-byte/ai-dev-agent">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=ai-dev-agent&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="ARIA (ai-dev-agent) GitHub Repository Card" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/yuvrajlaptop2008-byte/nova">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=nova&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="Nova GitHub Repository Card" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/yuvrajlaptop2008-byte/EduAI-V5">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=EduAI-V5&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="EduAI-V5 GitHub Repository Card" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/yuvrajlaptop2008-byte/readmeforge">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=readmeforge&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" width="48%" alt="ReadmeForge GitHub Repository Card" />
+  </a>
+  <a href="https://github.com/yuvrajlaptop2008-byte/ai-dev-agent">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=ai-dev-agent&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" width="48%" alt="ARIA (ai-dev-agent) GitHub Repository Card" />
+  </a>
+  <br/>
+  <a href="https://github.com/yuvrajlaptop2008-byte/nova">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=nova&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" width="48%" alt="Nova GitHub Repository Card" />
+  </a>
+  <a href="https://github.com/yuvrajlaptop2008-byte/EduAI-V5">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuvrajlaptop2008-byte&repo=EduAI-V5&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" width="48%" alt="EduAI-V5 GitHub Repository Card" />
+  </a>
+</p>
 
 ---
 
@@ -256,29 +243,18 @@ Visitors can review the concrete engineering decisions, system architectures, an
 
 ### 📊 GitHub Live Analytics & Activity
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td valign="middle">
-        <a href="https://github.com/yuvrajlaptop2008-byte">
-          <img src="https://github-readme-stats.vercel.app/api?username=yuvrajlaptop2008-byte&show_icons=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub Stats for Yuvraj Thakur" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/yuvrajlaptop2008-byte">
-          <img src="https://streak-stats.demolab.com/?user=yuvrajlaptop2008-byte&background=0d1117&ring=22d3ee&fire=8b5cf6&currStreakNum=22d3ee&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&border=30363d&border_radius=10" alt="GitHub Streak Stats for Yuvraj Thakur" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://github.com/yuvrajlaptop2008-byte">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajlaptop2008-byte&layout=compact&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top Languages by Yuvraj Thakur" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/yuvrajlaptop2008-byte">
+    <img src="https://github-readme-stats.vercel.app/api?username=yuvrajlaptop2008-byte&show_icons=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&border_color=30363d&border_radius=10" width="48%" alt="GitHub Stats for Yuvraj Thakur" />
+  </a>
+  <a href="https://github.com/yuvrajlaptop2008-byte">
+    <img src="https://streak-stats.demolab.com/?user=yuvrajlaptop2008-byte&background=0d1117&ring=22d3ee&fire=8b5cf6&currStreakNum=22d3ee&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&border=30363d&border_radius=10" width="48%" alt="GitHub Streak Stats for Yuvraj Thakur" />
+  </a>
+  <br/>
+  <a href="https://github.com/yuvrajlaptop2008-byte">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajlaptop2008-byte&layout=compact&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top Languages by Yuvraj Thakur" />
+  </a>
+</p>
 
 ---
 
